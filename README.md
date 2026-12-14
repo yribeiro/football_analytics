@@ -1184,6 +1184,7 @@ Check out the [`vizpiration`](https://github.com/eddwebster/football_analytics/t
 *    [`football-logos`](https://github.com/luukhopman/football-logos) by [Luuk Hopman](https://github.com/luukhopman) - all logos of teams in the top 20 European leagues. Season 2022/2023
 *    [`matplotsoccer`](https://github.com/TomDecroos/matplotsoccer) ⭐ - a Python library for visualising soccer event data by [Tom Decroos](https://twitter.com/TomDecroos)
 *    [`mplsoccer`](https://github.com/andrewRowlinson/mplsoccer) ⭐ - a Python library for plotting football pitches in matplotlib by [Andrew Rowlinson](https://twitter.com/numberstorm)
+*    [`pitchkit`](https://github.com/yribeiro/pitchkit) by [yribeiro](https://github.com/yribeiro) - a React-first football pitch visualisation library for the web ("mplsoccer for the web"), with loaders for StatsBomb, SkillCorner and Wyscout open data. See the docs [[link](https://www.pitchkitjs.com)]
 *    [`matplotlib-tutorials`](https://github.com/sonofacorner/matplotlib-tutorials) by [Son of a Corner](https://twitter.com/sonofacorner) - the Jupyter notebooks behind the [Son of a Corner](https://twitter.com/sonofacorner) matplotlib tutorials
 *    [`matplotsoccer`](https://github.com/TomDecroos/matplotsoccer) ⭐ by [Tom Decroos](https://twitter.com/tomdecroos) - package to visualize soccer data
 *    [`monderian-soccer-art`](https://github.com/devinpleuler/mondrian-soccer-art) by [Devin Pleuler](https://twitter.com/devinpleuler) - Python notebook for procedurally generating Mondrian-style soccer fields
