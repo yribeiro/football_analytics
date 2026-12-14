@@ -1165,6 +1165,7 @@ Check out the [`vizpiration`](https://github.com/eddwebster/football_analytics/t
 *    [Son of a Corner](https://www.sonofacorner.com/tag/tutorials/)'s [Viz of the week](https://www.sonofacorner.com/tag/viz-of-the-week/). See the following GitHub repo [[link](https://github.com/sonofacorner/soc-viz-of-the-week)] for code to create these visuals
 
 #### Tutorials
+*    [How to vibe code a post-match report](https://www.pitchkitjs.com/blog/vibe-code-a-post-match-report) by [yribeiro](https://github.com/yribeiro) - ten short prompts take a coding agent from an empty folder to a one-page post-match report on the Euro 2024 final, built with PitchKit and StatsBomb open data. No coding needed
 *    [Son of a Corner](https://www.sonofacorner.com/tag/tutorials/)'s matplotlib and Python tutorials [[link](https://www.sonofacorner.com/tag/tutorials/)]. Tutorials include:
      +    [xG Rolling Charts](https://www.sonofacorner.com/xg-rolling-plots/)
      +    [Effective Bar Charts](https://www.sonofacorner.com/effective-bar-charts-a-matplotlib-tutorial/)
